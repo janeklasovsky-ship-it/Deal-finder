@@ -2,6 +2,8 @@
 
 Napíšeš, na co máš chuť. Aplikace doporučí 1–3 recepty a pro vybraný recept najde nejlevnější akční nabídku každé ingredience na **kupi.cz**, **akcniceny.cz** a **letakomat.cz**.
 
+Jak je aplikace postavená (C4 diagramy, moduly, tok dat) je v [docs/architektura.md](docs/architektura.md). Pokyny pro práci s kódem s Claude Code jsou v [CLAUDE.md](CLAUDE.md).
+
 ## Instalace
 
 ```bash
