@@ -1,0 +1,28 @@
+# Nastavení aplikace Výhodný nákup
+
+# Zdroje v pořadí priority (při duplicitě se nechá nabídka z prvního).
+sources = ["kupi", "akcniceny", "letakomat"]
+
+# Obchody, které se nemají doporučovat (online, velkoobchody s registrací...).
+exclude_shops = ["Košík.cz", "Rohlík.cz", "JIP CC Cash & Carry", "Makro", "Adam Velkoobchod", "Tamda Foods"]
+
+# Zahrnout akce jen pro věrnostní kartu / aplikaci (ve výpisu označené 🎫).
+allow_club = true
+
+# Kolik alternativ vypsat pod nejlevnější nabídkou.
+alternatives = 2
+
+# Platnost HTTP cache nabídek v hodinách a odstup dotazů na stejný web v sekundách.
+cache_ttl_hours = 6
+request_delay_s = 1.0
+
+# --- Nákupní trasa (jen s přepínačem --kde "adresa") ---
+# Jak se přesouváš: "pesky", "kolo" nebo "auto".
+doprava = "pesky"
+# V jakém okruhu (km) hledat pobočky obchodů.
+okruh_km = 3
+# Kolik Kč ti stojí za to zajít do dalšího obchodu. Když je položka jinde levnější o méně,
+# koupí se v obchodě, který už na trase je.
+priplatek_za_obchod = 20
+# Má trasa končit zpátky na startu?
+navrat_domu = true

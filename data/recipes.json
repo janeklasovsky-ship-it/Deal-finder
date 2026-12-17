@@ -1,0 +1,2233 @@
+[
+ {
+  "name": "Svíčková na smetaně",
+  "aliases": [
+   "svíčková",
+   "svickova",
+   "svíčkovou"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Hovězí zadní",
+    "qty": 800,
+    "unit": "g",
+    "search": "hovězí zadní"
+   },
+   {
+    "item": "Mrkev",
+    "qty": 300,
+    "unit": "g",
+    "search": "mrkev"
+   },
+   {
+    "item": "Celer bulvový",
+    "qty": 150,
+    "unit": "g",
+    "search": "celer"
+   },
+   {
+    "item": "Petržel kořenová",
+    "qty": 150,
+    "unit": "g",
+    "search": "petržel"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Slanina",
+    "qty": 100,
+    "unit": "g",
+    "search": "slanina"
+   },
+   {
+    "item": "Smetana ke šlehání",
+    "qty": 400,
+    "unit": "ml",
+    "search": "smetana ke šlehání"
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 50,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   },
+   {
+    "item": "Máslo",
+    "qty": 50,
+    "unit": "g",
+    "search": "máslo"
+   },
+   {
+    "item": "Houskový knedlík",
+    "qty": 800,
+    "unit": "g",
+    "search": "houskový knedlík"
+   },
+   {
+    "item": "Brusinky (kompot)",
+    "qty": 200,
+    "unit": "g",
+    "search": "brusinky"
+   },
+   {
+    "item": "Citron",
+    "qty": 1,
+    "unit": "ks",
+    "search": "citron"
+   },
+   {
+    "item": "Hořčice",
+    "qty": 1,
+    "unit": "lžíce",
+    "search": "hořčice",
+    "pantry": true
+   },
+   {
+    "item": "Bobkový list, nové koření, pepř",
+    "qty": 1,
+    "unit": "ks",
+    "search": "bobkový list, nové koření, pepř",
+    "pantry": true
+   },
+   {
+    "item": "Ocet, cukr, sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "ocet, cukr, sůl",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Smažený sýr s hranolky",
+  "aliases": [
+   "smažený sýr",
+   "smazak",
+   "smažák",
+   "smaženej sýr"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Eidam 30 %",
+    "qty": 600,
+    "unit": "g",
+    "search": "eidam"
+   },
+   {
+    "item": "Vejce",
+    "qty": 3,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 100,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   },
+   {
+    "item": "Strouhanka",
+    "qty": 200,
+    "unit": "g",
+    "search": "strouhanka"
+   },
+   {
+    "item": "Hranolky",
+    "qty": 1000,
+    "unit": "g",
+    "search": "hranolky"
+   },
+   {
+    "item": "Tatarská omáčka",
+    "qty": 250,
+    "unit": "g",
+    "search": "tatarská omáčka"
+   },
+   {
+    "item": "Olej na smažení",
+    "qty": 1,
+    "unit": "l",
+    "search": "olej slunečnicový"
+   },
+   {
+    "item": "Sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "sůl",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Buřtguláš",
+  "aliases": [
+   "buřt guláš",
+   "buřtguláš",
+   "burt gulas",
+   "špekáčkový guláš"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Špekáčky",
+    "qty": 600,
+    "unit": "g",
+    "search": "špekáčky"
+   },
+   {
+    "item": "Cibule",
+    "qty": 3,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Brambory",
+    "qty": 800,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Sladká paprika mletá",
+    "qty": 2,
+    "unit": "lžíce",
+    "search": "sladká paprika mletá",
+    "pantry": true
+   },
+   {
+    "item": "Rajský protlak",
+    "qty": 70,
+    "unit": "g",
+    "search": "protlak"
+   },
+   {
+    "item": "Česnek",
+    "qty": 1,
+    "unit": "ks",
+    "search": "česnek"
+   },
+   {
+    "item": "Chléb",
+    "qty": 1,
+    "unit": "ks",
+    "search": "chléb"
+   },
+   {
+    "item": "Kmín, majoránka, sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "kmín, majoránka, sůl",
+    "pantry": true
+   },
+   {
+    "item": "Olej",
+    "qty": 1,
+    "unit": "ks",
+    "search": "olej",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Hovězí guláš s knedlíkem",
+  "aliases": [
+   "guláš",
+   "gulas",
+   "hovězí guláš",
+   "segedínský"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Hovězí kližka",
+    "qty": 800,
+    "unit": "g",
+    "search": "hovězí kližka"
+   },
+   {
+    "item": "Cibule",
+    "qty": 4,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Rajský protlak",
+    "qty": 70,
+    "unit": "g",
+    "search": "protlak"
+   },
+   {
+    "item": "Houskový knedlík",
+    "qty": 800,
+    "unit": "g",
+    "search": "houskový knedlík"
+   },
+   {
+    "item": "Česnek",
+    "qty": 1,
+    "unit": "ks",
+    "search": "česnek"
+   },
+   {
+    "item": "Sladká paprika mletá",
+    "qty": 2,
+    "unit": "lžíce",
+    "search": "sladká paprika mletá",
+    "pantry": true
+   },
+   {
+    "item": "Kmín, majoránka, sůl, pepř",
+    "qty": 1,
+    "unit": "ks",
+    "search": "kmín, majoránka, sůl, pepř",
+    "pantry": true
+   },
+   {
+    "item": "Sádlo",
+    "qty": 50,
+    "unit": "g",
+    "search": "sádlo"
+   }
+  ]
+ },
+ {
+  "name": "Vepřo knedlo zelo",
+  "aliases": [
+   "vepřo knedlo zelo",
+   "vepřová pečeně",
+   "vepřové se zelím",
+   "knedlo zelo"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Vepřová plec",
+    "qty": 1000,
+    "unit": "g",
+    "search": "vepřová plec"
+   },
+   {
+    "item": "Kysané zelí",
+    "qty": 800,
+    "unit": "g",
+    "search": "kysané zelí"
+   },
+   {
+    "item": "Cibule",
+    "qty": 2,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Houskový knedlík",
+    "qty": 800,
+    "unit": "g",
+    "search": "houskový knedlík"
+   },
+   {
+    "item": "Bramborový knedlík",
+    "qty": 1,
+    "unit": "ks",
+    "search": "bramborový knedlík"
+   },
+   {
+    "item": "Kmín, sůl, cukr",
+    "qty": 1,
+    "unit": "ks",
+    "search": "kmín, sůl, cukr",
+    "pantry": true
+   },
+   {
+    "item": "Sádlo",
+    "qty": 50,
+    "unit": "g",
+    "search": "sádlo"
+   }
+  ]
+ },
+ {
+  "name": "Kuřecí řízek s bramborovým salátem",
+  "aliases": [
+   "řízek",
+   "rizek",
+   "kuřecí řízek",
+   "smažený řízek",
+   "bramborový salát"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Kuřecí prsní řízky",
+    "qty": 600,
+    "unit": "g",
+    "search": "kuřecí prsní"
+   },
+   {
+    "item": "Vejce",
+    "qty": 4,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Strouhanka",
+    "qty": 200,
+    "unit": "g",
+    "search": "strouhanka"
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 100,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   },
+   {
+    "item": "Brambory",
+    "qty": 1000,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Majonéza",
+    "qty": 250,
+    "unit": "g",
+    "search": "majonéza"
+   },
+   {
+    "item": "Sterilované okurky",
+    "qty": 1,
+    "unit": "ks",
+    "search": "okurky sterilované"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Mrkev",
+    "qty": 200,
+    "unit": "g",
+    "search": "mrkev"
+   },
+   {
+    "item": "Olej na smažení",
+    "qty": 1,
+    "unit": "l",
+    "search": "olej slunečnicový"
+   },
+   {
+    "item": "Sůl, pepř",
+    "qty": 1,
+    "unit": "ks",
+    "search": "sůl, pepř",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Vepřový řízek s bramborem",
+  "aliases": [
+   "vepřový řízek",
+   "přírodní řízek"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Vepřová kýta",
+    "qty": 600,
+    "unit": "g",
+    "search": "vepřová kýta"
+   },
+   {
+    "item": "Vejce",
+    "qty": 3,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Strouhanka",
+    "qty": 200,
+    "unit": "g",
+    "search": "strouhanka"
+   },
+   {
+    "item": "Brambory",
+    "qty": 1000,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Máslo",
+    "qty": 50,
+    "unit": "g",
+    "search": "máslo"
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 100,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   },
+   {
+    "item": "Olej na smažení",
+    "qty": 1,
+    "unit": "l",
+    "search": "olej slunečnicový"
+   },
+   {
+    "item": "Citron",
+    "qty": 1,
+    "unit": "ks",
+    "search": "citron"
+   }
+  ]
+ },
+ {
+  "name": "Rajská omáčka s hovězím",
+  "aliases": [
+   "rajská",
+   "rajská omáčka",
+   "rajska"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Hovězí zadní",
+    "qty": 700,
+    "unit": "g",
+    "search": "hovězí zadní"
+   },
+   {
+    "item": "Rajský protlak",
+    "qty": 280,
+    "unit": "g",
+    "search": "protlak"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Houskový knedlík",
+    "qty": 800,
+    "unit": "g",
+    "search": "houskový knedlík"
+   },
+   {
+    "item": "Máslo",
+    "qty": 50,
+    "unit": "g",
+    "search": "máslo"
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 50,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   },
+   {
+    "item": "Cukr, sůl, nové koření, bobkový list",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cukr, sůl, nové koření, bobkový list",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Koprová omáčka s vejcem",
+  "aliases": [
+   "koprovka",
+   "koprová omáčka",
+   "koprová"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Mléko",
+    "qty": 1,
+    "unit": "l",
+    "search": "mléko polotučné"
+   },
+   {
+    "item": "Smetana na vaření",
+    "qty": 200,
+    "unit": "ml",
+    "search": "smetana na vaření"
+   },
+   {
+    "item": "Kopr",
+    "qty": 1,
+    "unit": "ks",
+    "search": "kopr"
+   },
+   {
+    "item": "Vejce",
+    "qty": 8,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Brambory",
+    "qty": 1000,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Máslo",
+    "qty": 50,
+    "unit": "g",
+    "search": "máslo"
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 50,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   },
+   {
+    "item": "Ocet, cukr, sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "ocet, cukr, sůl",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Španělský ptáček",
+  "aliases": [
+   "španělský ptáček",
+   "spanelsky ptacek",
+   "ptáčky"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Hovězí zadní",
+    "qty": 700,
+    "unit": "g",
+    "search": "hovězí zadní"
+   },
+   {
+    "item": "Slanina",
+    "qty": 150,
+    "unit": "g",
+    "search": "slanina"
+   },
+   {
+    "item": "Párky",
+    "qty": 200,
+    "unit": "g",
+    "search": "párky"
+   },
+   {
+    "item": "Vejce",
+    "qty": 4,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Sterilované okurky",
+    "qty": 1,
+    "unit": "ks",
+    "search": "okurky sterilované"
+   },
+   {
+    "item": "Cibule",
+    "qty": 2,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Rýže",
+    "qty": 400,
+    "unit": "g",
+    "search": "rýže"
+   },
+   {
+    "item": "Hořčice",
+    "qty": 1,
+    "unit": "lžíce",
+    "search": "hořčice",
+    "pantry": true
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 30,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Pečené kuře s bramborem",
+  "aliases": [
+   "pečené kuře",
+   "kuře",
+   "kuře na másle"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Kuře celé",
+    "qty": 1500,
+    "unit": "g",
+    "search": "kuře celé"
+   },
+   {
+    "item": "Brambory",
+    "qty": 1000,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Máslo",
+    "qty": 100,
+    "unit": "g",
+    "search": "máslo"
+   },
+   {
+    "item": "Česnek",
+    "qty": 1,
+    "unit": "ks",
+    "search": "česnek"
+   },
+   {
+    "item": "Kmín, sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "kmín, sůl",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Kuřecí na paprice",
+  "aliases": [
+   "kuře na paprice",
+   "paprikáš",
+   "kuřecí paprikáš",
+   "kuřecí na paprice"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Kuřecí stehna",
+    "qty": 1000,
+    "unit": "g",
+    "search": "kuřecí stehna"
+   },
+   {
+    "item": "Cibule",
+    "qty": 2,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Smetana ke šlehání",
+    "qty": 250,
+    "unit": "ml",
+    "search": "smetana ke šlehání"
+   },
+   {
+    "item": "Těstoviny",
+    "qty": 500,
+    "unit": "g",
+    "search": "těstoviny"
+   },
+   {
+    "item": "Sladká paprika mletá",
+    "qty": 2,
+    "unit": "lžíce",
+    "search": "sladká paprika mletá",
+    "pantry": true
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 30,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Kuře na kari s rýží",
+  "aliases": [
+   "kari",
+   "curry",
+   "kuře kari"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Kuřecí prsní řízky",
+    "qty": 600,
+    "unit": "g",
+    "search": "kuřecí prsní"
+   },
+   {
+    "item": "Smetana na vaření",
+    "qty": 250,
+    "unit": "ml",
+    "search": "smetana na vaření"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Rýže",
+    "qty": 400,
+    "unit": "g",
+    "search": "rýže"
+   },
+   {
+    "item": "Kari koření",
+    "qty": 2,
+    "unit": "lžíce",
+    "search": "kari koření",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Špagety Bolognese",
+  "aliases": [
+   "boloňské špagety",
+   "bolognese",
+   "boloňská omáčka",
+   "špagety"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Mleté maso",
+    "qty": 500,
+    "unit": "g",
+    "search": "mleté maso"
+   },
+   {
+    "item": "Špagety",
+    "qty": 500,
+    "unit": "g",
+    "search": "špagety"
+   },
+   {
+    "item": "Rajčata v plechovce",
+    "qty": 800,
+    "unit": "g",
+    "search": "rajčata loupaná"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Česnek",
+    "qty": 1,
+    "unit": "ks",
+    "search": "česnek"
+   },
+   {
+    "item": "Mrkev",
+    "qty": 150,
+    "unit": "g",
+    "search": "mrkev"
+   },
+   {
+    "item": "Parmazán",
+    "qty": 100,
+    "unit": "g",
+    "search": "parmazán"
+   },
+   {
+    "item": "Bazalka, oregano, sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "bazalka, oregano, sůl",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Špagety Carbonara",
+  "aliases": [
+   "carbonara",
+   "karbonara"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Špagety",
+    "qty": 500,
+    "unit": "g",
+    "search": "špagety"
+   },
+   {
+    "item": "Slanina",
+    "qty": 200,
+    "unit": "g",
+    "search": "slanina"
+   },
+   {
+    "item": "Vejce",
+    "qty": 4,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Parmazán",
+    "qty": 100,
+    "unit": "g",
+    "search": "parmazán"
+   },
+   {
+    "item": "Pepř, sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "pepř, sůl",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Lasagne",
+  "aliases": [
+   "lasagne",
+   "lazaně",
+   "lasagna"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Lasagne těstoviny",
+    "qty": 250,
+    "unit": "g",
+    "search": "lasagne"
+   },
+   {
+    "item": "Mleté maso",
+    "qty": 500,
+    "unit": "g",
+    "search": "mleté maso"
+   },
+   {
+    "item": "Rajčata v plechovce",
+    "qty": 400,
+    "unit": "g",
+    "search": "rajčata loupaná"
+   },
+   {
+    "item": "Mléko",
+    "qty": 500,
+    "unit": "ml",
+    "search": "mléko polotučné"
+   },
+   {
+    "item": "Máslo",
+    "qty": 50,
+    "unit": "g",
+    "search": "máslo"
+   },
+   {
+    "item": "Mozzarella",
+    "qty": 250,
+    "unit": "g",
+    "search": "mozzarella"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 50,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Bramboráky",
+  "aliases": [
+   "bramboráky",
+   "bramborák",
+   "cmunda"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Brambory",
+    "qty": 1000,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Vejce",
+    "qty": 2,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Česnek",
+    "qty": 1,
+    "unit": "ks",
+    "search": "česnek"
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 150,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   },
+   {
+    "item": "Sádlo",
+    "qty": 200,
+    "unit": "g",
+    "search": "sádlo"
+   },
+   {
+    "item": "Majoránka, sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "majoránka, sůl",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Bramborové knedlíky se zelím a uzeným",
+  "aliases": [
+   "uzené",
+   "uzené se zelím",
+   "bramborové knedlíky"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Uzené maso",
+    "qty": 600,
+    "unit": "g",
+    "search": "uzená krkovice"
+   },
+   {
+    "item": "Kysané zelí",
+    "qty": 800,
+    "unit": "g",
+    "search": "kysané zelí"
+   },
+   {
+    "item": "Brambory",
+    "qty": 1000,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Hrubá mouka",
+    "qty": 300,
+    "unit": "g",
+    "search": "mouka hrubá"
+   },
+   {
+    "item": "Vejce",
+    "qty": 1,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Cibule",
+    "qty": 2,
+    "unit": "ks",
+    "search": "cibule"
+   }
+  ]
+ },
+ {
+  "name": "Česnečka",
+  "aliases": [
+   "česnečka",
+   "cesnecka",
+   "česneková polévka"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Česnek",
+    "qty": 2,
+    "unit": "ks",
+    "search": "česnek"
+   },
+   {
+    "item": "Brambory",
+    "qty": 500,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Eidam 30 %",
+    "qty": 150,
+    "unit": "g",
+    "search": "eidam"
+   },
+   {
+    "item": "Chléb",
+    "qty": 1,
+    "unit": "ks",
+    "search": "chléb"
+   },
+   {
+    "item": "Kmín, majoránka, sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "kmín, majoránka, sůl",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Kulajda",
+  "aliases": [
+   "kulajda"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Brambory",
+    "qty": 400,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Smetana ke šlehání",
+    "qty": 250,
+    "unit": "ml",
+    "search": "smetana ke šlehání"
+   },
+   {
+    "item": "Žampiony",
+    "qty": 250,
+    "unit": "g",
+    "search": "žampiony"
+   },
+   {
+    "item": "Vejce",
+    "qty": 4,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Kopr",
+    "qty": 1,
+    "unit": "ks",
+    "search": "kopr"
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 30,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   },
+   {
+    "item": "Ocet, sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "ocet, sůl",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Gulášová polévka",
+  "aliases": [
+   "gulášovka",
+   "gulášová polévka"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Hovězí kližka",
+    "qty": 400,
+    "unit": "g",
+    "search": "hovězí kližka"
+   },
+   {
+    "item": "Brambory",
+    "qty": 500,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Cibule",
+    "qty": 2,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Rajský protlak",
+    "qty": 70,
+    "unit": "g",
+    "search": "protlak"
+   },
+   {
+    "item": "Sladká paprika mletá",
+    "qty": 2,
+    "unit": "lžíce",
+    "search": "sladká paprika mletá",
+    "pantry": true
+   },
+   {
+    "item": "Kmín, majoránka",
+    "qty": 1,
+    "unit": "ks",
+    "search": "kmín, majoránka",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Hovězí vývar s nudlemi",
+  "aliases": [
+   "vývar",
+   "hovězí polévka",
+   "slepičí polévka",
+   "polévka"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Hovězí kosti / maso",
+    "qty": 800,
+    "unit": "g",
+    "search": "hovězí hrudí"
+   },
+   {
+    "item": "Mrkev",
+    "qty": 200,
+    "unit": "g",
+    "search": "mrkev"
+   },
+   {
+    "item": "Petržel kořenová",
+    "qty": 100,
+    "unit": "g",
+    "search": "petržel"
+   },
+   {
+    "item": "Celer bulvový",
+    "qty": 100,
+    "unit": "g",
+    "search": "celer"
+   },
+   {
+    "item": "Polévkové nudle",
+    "qty": 250,
+    "unit": "g",
+    "search": "nudle"
+   },
+   {
+    "item": "Sůl, pepř, nové koření",
+    "qty": 1,
+    "unit": "ks",
+    "search": "sůl, pepř, nové koření",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Čočka na kyselo s vejcem",
+  "aliases": [
+   "čočka",
+   "čočka na kyselo"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Čočka",
+    "qty": 500,
+    "unit": "g",
+    "search": "čočka"
+   },
+   {
+    "item": "Vejce",
+    "qty": 4,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Sterilované okurky",
+    "qty": 1,
+    "unit": "ks",
+    "search": "okurky sterilované"
+   },
+   {
+    "item": "Ocet, sůl, cukr",
+    "qty": 1,
+    "unit": "ks",
+    "search": "ocet, sůl, cukr",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Rizoto s kuřecím masem",
+  "aliases": [
+   "rizoto",
+   "rizotto"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Kuřecí prsní řízky",
+    "qty": 500,
+    "unit": "g",
+    "search": "kuřecí prsní"
+   },
+   {
+    "item": "Rýže",
+    "qty": 400,
+    "unit": "g",
+    "search": "rýže"
+   },
+   {
+    "item": "Hrášek mražený",
+    "qty": 300,
+    "unit": "g",
+    "search": "hrášek"
+   },
+   {
+    "item": "Mrkev",
+    "qty": 200,
+    "unit": "g",
+    "search": "mrkev"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Eidam 30 %",
+    "qty": 100,
+    "unit": "g",
+    "search": "eidam"
+   }
+  ]
+ },
+ {
+  "name": "Ovocné knedlíky",
+  "aliases": [
+   "ovocné knedlíky",
+   "jahodové knedlíky",
+   "švestkové knedlíky"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Tvaroh",
+    "qty": 500,
+    "unit": "g",
+    "search": "tvaroh"
+   },
+   {
+    "item": "Polohrubá mouka",
+    "qty": 300,
+    "unit": "g",
+    "search": "mouka polohrubá"
+   },
+   {
+    "item": "Vejce",
+    "qty": 1,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Mražené ovoce",
+    "qty": 500,
+    "unit": "g",
+    "search": "jahody mražené"
+   },
+   {
+    "item": "Máslo",
+    "qty": 100,
+    "unit": "g",
+    "search": "máslo"
+   },
+   {
+    "item": "Cukr moučka",
+    "qty": 100,
+    "unit": "g",
+    "search": "cukr moučka",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Palačinky",
+  "aliases": [
+   "palačinky",
+   "palacinky",
+   "lívance"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Mléko",
+    "qty": 500,
+    "unit": "ml",
+    "search": "mléko polotučné"
+   },
+   {
+    "item": "Vejce",
+    "qty": 2,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 200,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   },
+   {
+    "item": "Džem",
+    "qty": 1,
+    "unit": "ks",
+    "search": "džem"
+   },
+   {
+    "item": "Olej",
+    "qty": 1,
+    "unit": "ks",
+    "search": "olej",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Hamburger",
+  "aliases": [
+   "hamburger",
+   "burger",
+   "burgery"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Hovězí mleté maso",
+    "qty": 600,
+    "unit": "g",
+    "search": "hovězí mleté"
+   },
+   {
+    "item": "Hamburgerové bulky",
+    "qty": 4,
+    "unit": "ks",
+    "search": "bulky hamburger"
+   },
+   {
+    "item": "Cheddar plátky",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cheddar"
+   },
+   {
+    "item": "Rajčata",
+    "qty": 300,
+    "unit": "g",
+    "search": "rajčata"
+   },
+   {
+    "item": "Ledový salát",
+    "qty": 1,
+    "unit": "ks",
+    "search": "salát ledový"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Kečup, hořčice",
+    "qty": 1,
+    "unit": "ks",
+    "search": "kečup, hořčice",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Pizza domácí",
+  "aliases": [
+   "pizza",
+   "pizzu"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Hladká mouka",
+    "qty": 500,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   },
+   {
+    "item": "Droždí",
+    "qty": 1,
+    "unit": "ks",
+    "search": "droždí"
+   },
+   {
+    "item": "Rajčata v plechovce",
+    "qty": 400,
+    "unit": "g",
+    "search": "rajčata loupaná"
+   },
+   {
+    "item": "Mozzarella",
+    "qty": 250,
+    "unit": "g",
+    "search": "mozzarella"
+   },
+   {
+    "item": "Šunka",
+    "qty": 200,
+    "unit": "g",
+    "search": "šunka"
+   },
+   {
+    "item": "Žampiony",
+    "qty": 250,
+    "unit": "g",
+    "search": "žampiony"
+   }
+  ]
+ },
+ {
+  "name": "Smažený kapr s bramborovým salátem",
+  "aliases": [
+   "kapr",
+   "smažený kapr",
+   "vánoční večeře"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Kapr porce",
+    "qty": 1000,
+    "unit": "g",
+    "search": "kapr"
+   },
+   {
+    "item": "Vejce",
+    "qty": 6,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Strouhanka",
+    "qty": 200,
+    "unit": "g",
+    "search": "strouhanka"
+   },
+   {
+    "item": "Brambory",
+    "qty": 1000,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Majonéza",
+    "qty": 250,
+    "unit": "g",
+    "search": "majonéza"
+   },
+   {
+    "item": "Sterilované okurky",
+    "qty": 1,
+    "unit": "ks",
+    "search": "okurky sterilované"
+   },
+   {
+    "item": "Mrkev",
+    "qty": 200,
+    "unit": "g",
+    "search": "mrkev"
+   },
+   {
+    "item": "Celer bulvový",
+    "qty": 100,
+    "unit": "g",
+    "search": "celer"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Olej na smažení",
+    "qty": 1,
+    "unit": "l",
+    "search": "olej slunečnicový"
+   },
+   {
+    "item": "Hladká mouka",
+    "qty": 100,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Losos s bramborovou kaší",
+  "aliases": [
+   "losos",
+   "ryba"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Losos filet",
+    "qty": 600,
+    "unit": "g",
+    "search": "losos"
+   },
+   {
+    "item": "Brambory",
+    "qty": 1000,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Mléko",
+    "qty": 200,
+    "unit": "ml",
+    "search": "mléko polotučné"
+   },
+   {
+    "item": "Máslo",
+    "qty": 80,
+    "unit": "g",
+    "search": "máslo"
+   },
+   {
+    "item": "Citron",
+    "qty": 1,
+    "unit": "ks",
+    "search": "citron"
+   }
+  ]
+ },
+ {
+  "name": "Vepřová krkovice na grilu",
+  "aliases": [
+   "krkovice",
+   "grilovaná krkovice",
+   "steak"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Vepřová krkovice",
+    "qty": 1000,
+    "unit": "g",
+    "search": "vepřová krkovice"
+   },
+   {
+    "item": "Brambory",
+    "qty": 1000,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Česnek",
+    "qty": 1,
+    "unit": "ks",
+    "search": "česnek"
+   },
+   {
+    "item": "Hořčice",
+    "qty": 1,
+    "unit": "lžíce",
+    "search": "hořčice",
+    "pantry": true
+   },
+   {
+    "item": "Olej, sůl, pepř",
+    "qty": 1,
+    "unit": "ks",
+    "search": "olej, sůl, pepř",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Sekaná s bramborovou kaší",
+  "aliases": [
+   "sekaná",
+   "sekana",
+   "fašírka"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Mleté maso",
+    "qty": 800,
+    "unit": "g",
+    "search": "mleté maso"
+   },
+   {
+    "item": "Vejce",
+    "qty": 2,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Rohlíky",
+    "qty": 2,
+    "unit": "ks",
+    "search": "rohlík"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Brambory",
+    "qty": 1000,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Mléko",
+    "qty": 300,
+    "unit": "ml",
+    "search": "mléko polotučné"
+   },
+   {
+    "item": "Máslo",
+    "qty": 50,
+    "unit": "g",
+    "search": "máslo"
+   },
+   {
+    "item": "Majoránka, sůl, pepř",
+    "qty": 1,
+    "unit": "ks",
+    "search": "majoránka, sůl, pepř",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Plněné papriky v rajské",
+  "aliases": [
+   "plněné papriky",
+   "plněná paprika"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Papriky",
+    "qty": 8,
+    "unit": "ks",
+    "search": "paprika"
+   },
+   {
+    "item": "Mleté maso",
+    "qty": 500,
+    "unit": "g",
+    "search": "mleté maso"
+   },
+   {
+    "item": "Rýže",
+    "qty": 400,
+    "unit": "g",
+    "search": "rýže"
+   },
+   {
+    "item": "Rajský protlak",
+    "qty": 280,
+    "unit": "g",
+    "search": "protlak"
+   },
+   {
+    "item": "Vejce",
+    "qty": 1,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   }
+  ]
+ },
+ {
+  "name": "Zapečené těstoviny s uzeným",
+  "aliases": [
+   "zapékané těstoviny",
+   "zapečené těstoviny",
+   "flíčky"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Těstoviny",
+    "qty": 500,
+    "unit": "g",
+    "search": "těstoviny"
+   },
+   {
+    "item": "Uzené maso",
+    "qty": 300,
+    "unit": "g",
+    "search": "uzená krkovice"
+   },
+   {
+    "item": "Vejce",
+    "qty": 4,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Mléko",
+    "qty": 300,
+    "unit": "ml",
+    "search": "mléko polotučné"
+   },
+   {
+    "item": "Eidam 30 %",
+    "qty": 150,
+    "unit": "g",
+    "search": "eidam"
+   }
+  ]
+ },
+ {
+  "name": "Halušky s brynzou",
+  "aliases": [
+   "halušky",
+   "brynzové halušky"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Brambory",
+    "qty": 1000,
+    "unit": "g",
+    "search": "brambory"
+   },
+   {
+    "item": "Hrubá mouka",
+    "qty": 300,
+    "unit": "g",
+    "search": "mouka hrubá"
+   },
+   {
+    "item": "Brynza",
+    "qty": 250,
+    "unit": "g",
+    "search": "brynza"
+   },
+   {
+    "item": "Slanina",
+    "qty": 150,
+    "unit": "g",
+    "search": "slanina"
+   },
+   {
+    "item": "Vejce",
+    "qty": 1,
+    "unit": "ks",
+    "search": "vejce"
+   }
+  ]
+ },
+ {
+  "name": "Kuřecí stehna s rýží",
+  "aliases": [
+   "kuřecí stehna",
+   "pečená stehna"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Kuřecí stehna",
+    "qty": 1200,
+    "unit": "g",
+    "search": "kuřecí stehna"
+   },
+   {
+    "item": "Rýže",
+    "qty": 400,
+    "unit": "g",
+    "search": "rýže"
+   },
+   {
+    "item": "Česnek",
+    "qty": 1,
+    "unit": "ks",
+    "search": "česnek"
+   },
+   {
+    "item": "Sladká paprika, sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "sladká paprika, sůl",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Chilli con carne",
+  "aliases": [
+   "chilli",
+   "chili con carne",
+   "fazole"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Mleté maso",
+    "qty": 500,
+    "unit": "g",
+    "search": "mleté maso"
+   },
+   {
+    "item": "Fazole červené",
+    "qty": 800,
+    "unit": "g",
+    "search": "fazole"
+   },
+   {
+    "item": "Rajčata v plechovce",
+    "qty": 400,
+    "unit": "g",
+    "search": "rajčata loupaná"
+   },
+   {
+    "item": "Cibule",
+    "qty": 2,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Kukuřice",
+    "qty": 300,
+    "unit": "g",
+    "search": "kukuřice"
+   },
+   {
+    "item": "Chléb",
+    "qty": 1,
+    "unit": "ks",
+    "search": "chléb"
+   },
+   {
+    "item": "Chilli, kmín, sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "chilli, kmín, sůl",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Řecký salát",
+  "aliases": [
+   "salát",
+   "řecký salát",
+   "zelenina"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Rajčata",
+    "qty": 500,
+    "unit": "g",
+    "search": "rajčata"
+   },
+   {
+    "item": "Okurka salátová",
+    "qty": 1,
+    "unit": "ks",
+    "search": "okurka salátová"
+   },
+   {
+    "item": "Papriky",
+    "qty": 2,
+    "unit": "ks",
+    "search": "paprika"
+   },
+   {
+    "item": "Balkánský sýr / feta",
+    "qty": 200,
+    "unit": "g",
+    "search": "balkánský sýr"
+   },
+   {
+    "item": "Olivy",
+    "qty": 1,
+    "unit": "ks",
+    "search": "olivy"
+   },
+   {
+    "item": "Cibule",
+    "qty": 1,
+    "unit": "ks",
+    "search": "cibule"
+   },
+   {
+    "item": "Olej olivový",
+    "qty": 1,
+    "unit": "ks",
+    "search": "olej olivový",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Míchaná vajíčka se šunkou",
+  "aliases": [
+   "vajíčka",
+   "míchaná vejce",
+   "snídaně",
+   "omeleta"
+  ],
+  "portions": 2,
+  "ingredients": [
+   {
+    "item": "Vejce",
+    "qty": 6,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Šunka",
+    "qty": 100,
+    "unit": "g",
+    "search": "šunka"
+   },
+   {
+    "item": "Máslo",
+    "qty": 30,
+    "unit": "g",
+    "search": "máslo"
+   },
+   {
+    "item": "Pažitka",
+    "qty": 1,
+    "unit": "ks",
+    "search": "pažitka"
+   },
+   {
+    "item": "Chléb",
+    "qty": 1,
+    "unit": "ks",
+    "search": "chléb"
+   }
+  ]
+ },
+ {
+  "name": "Bábovka",
+  "aliases": [
+   "bábovka",
+   "babovka",
+   "buchta",
+   "koláč"
+  ],
+  "portions": 8,
+  "ingredients": [
+   {
+    "item": "Polohrubá mouka",
+    "qty": 400,
+    "unit": "g",
+    "search": "mouka polohrubá"
+   },
+   {
+    "item": "Cukr krupice",
+    "qty": 200,
+    "unit": "g",
+    "search": "cukr krupice"
+   },
+   {
+    "item": "Vejce",
+    "qty": 4,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Mléko",
+    "qty": 250,
+    "unit": "ml",
+    "search": "mléko polotučné"
+   },
+   {
+    "item": "Máslo",
+    "qty": 150,
+    "unit": "g",
+    "search": "máslo"
+   },
+   {
+    "item": "Kakao",
+    "qty": 30,
+    "unit": "g",
+    "search": "kakao"
+   },
+   {
+    "item": "Prášek do pečiva",
+    "qty": 1,
+    "unit": "ks",
+    "search": "prášek do pečiva",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Vánoční cukroví – vanilkové rohlíčky",
+  "aliases": [
+   "cukroví",
+   "vanilkové rohlíčky",
+   "rohlíčky"
+  ],
+  "portions": 8,
+  "ingredients": [
+   {
+    "item": "Hladká mouka",
+    "qty": 300,
+    "unit": "g",
+    "search": "mouka hladká",
+    "pantry": true
+   },
+   {
+    "item": "Máslo",
+    "qty": 250,
+    "unit": "g",
+    "search": "máslo"
+   },
+   {
+    "item": "Vlašské ořechy",
+    "qty": 100,
+    "unit": "g",
+    "search": "vlašské ořechy"
+   },
+   {
+    "item": "Cukr moučka",
+    "qty": 150,
+    "unit": "g",
+    "search": "cukr moučka"
+   },
+   {
+    "item": "Vanilkový cukr",
+    "qty": 3,
+    "unit": "ks",
+    "search": "vanilkový cukr",
+    "pantry": true
+   }
+  ]
+ },
+ {
+  "name": "Pad thai s kuřecím masem",
+  "aliases": [
+   "pad thai",
+   "padthai",
+   "thajské nudle"
+  ],
+  "portions": 4,
+  "ingredients": [
+   {
+    "item": "Rýžové nudle",
+    "qty": 250,
+    "unit": "g",
+    "search": "rýžové nudle"
+   },
+   {
+    "item": "Kuřecí prsní řízky",
+    "qty": 400,
+    "unit": "g",
+    "search": "kuřecí prsní"
+   },
+   {
+    "item": "Vejce",
+    "qty": 2,
+    "unit": "ks",
+    "search": "vejce"
+   },
+   {
+    "item": "Arašídy",
+    "qty": 100,
+    "unit": "g",
+    "search": "arašídy"
+   },
+   {
+    "item": "Sójová omáčka",
+    "qty": 1,
+    "unit": "ks",
+    "search": "sójová omáčka"
+   },
+   {
+    "item": "Jarní cibulka",
+    "qty": 1,
+    "unit": "ks",
+    "search": "jarní cibulka"
+   },
+   {
+    "item": "Limetka",
+    "qty": 1,
+    "unit": "ks",
+    "search": "limetky"
+   },
+   {
+    "item": "Olej, cukr, sůl",
+    "qty": 1,
+    "unit": "ks",
+    "search": "olej, cukr, sůl",
+    "pantry": true
+   }
+  ],
+  "source": "claude-code"
+ }
+]

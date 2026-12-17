@@ -1,0 +1,255 @@
+{
+  "smetana": [
+    "zakys",
+    "kysan",
+    "do kavy",
+    "kiri",
+    "tvaroh",
+    "syr",
+    "dezert",
+    "zmrzlin",
+    "sprej",
+    "bez laktozy"
+  ],
+  "maslo": [
+    "pomazank",
+    "arasid",
+    "bylink",
+    "cesnek",
+    "kakaov",
+    "ghi",
+    "rostlinn",
+    "slehac"
+  ],
+  "mleko": [
+    "kondenz",
+    "cokolad",
+    "kokos",
+    "mandl",
+    "ovesn",
+    "sojov",
+    "napoj",
+    "kava",
+    "susen"
+  ],
+  "mouka": [
+    "tortil",
+    "kukur",
+    "zitn",
+    "celozrn",
+    "pohank",
+    "rys"
+  ],
+  "vejce": [
+    "cokol",
+    "kinder",
+    "pomazank",
+    "salat",
+    "polevk",
+    "instant",
+    "maggi",
+    "vitana",
+    "nudle",
+    "testovin"
+  ],
+  "cibule": [
+    "krouz",
+    "smazen",
+    "susen",
+    "salat",
+    "jarni"
+  ],
+  "mrkev": [
+    "salat",
+    "stav",
+    "pyre",
+    "detsk"
+  ],
+  "brambor": [
+    "lupin",
+    "chips",
+    "hranol",
+    "kase",
+    "knedl",
+    "salat",
+    "krokety",
+    "placky",
+    "pyre",
+    "sladk"
+  ],
+  "hranolky": [
+    "chips"
+  ],
+  "rajcat": [
+    "susen",
+    "kecup",
+    "salsa",
+    "omack",
+    "pyre",
+    "polevk"
+  ],
+  "paprika": [
+    "chips",
+    "lupin",
+    "mlet",
+    "uzen",
+    "susen",
+    "plnen"
+  ],
+  "sunka": [
+    "krut",
+    "pizza",
+    "salat",
+    "chleb",
+    "toast",
+    "rolk"
+  ],
+  "slanina": [
+    "chips",
+    "lupin",
+    "krek"
+  ],
+  "hovezi": [
+    "konzerv",
+    "vyvar",
+    "bujon",
+    "pastika",
+    "jerky",
+    "pro psy",
+    "pro kocky",
+    "granule"
+  ],
+  "veprov": [
+    "konzerv",
+    "pastika",
+    "sadlo",
+    "kuze",
+    "pro psy"
+  ],
+  "kureci": [
+    "vyvar",
+    "bujon",
+    "pastika",
+    "pro psy",
+    "pro kocky",
+    "granule",
+    "nugget",
+    "konzerv",
+    "sunka",
+    "salam",
+    "parky",
+    "parek",
+    "uzen",
+    "platk",
+    "klobas",
+    "pecene maso"
+  ],
+  "syr": [
+    "pizza",
+    "chips",
+    "krekr",
+    "tycinky",
+    "omack"
+  ],
+  "eidam": [
+    "platky",
+    "strouhan",
+    "uzen"
+  ],
+  "hermelin": [
+    "nakladan"
+  ],
+  "knedlik": [
+    "ovocn",
+    "svestk",
+    "merunk",
+    "jahod",
+    "tvaroh"
+  ],
+  "testovin": [
+    "salat",
+    "hotov",
+    "instant"
+  ],
+  "ryze": [
+    "chlebicky",
+    "chips",
+    "mleko",
+    "napoj",
+    "nudle",
+    "kase",
+    "susen",
+    "vafl"
+  ],
+  "cesnek": [
+    "omack",
+    "dresink",
+    "maslo",
+    "chleb",
+    "bageta",
+    "granul",
+    "susen",
+    "mlet",
+    "pasta",
+    "pyre",
+    "sul",
+    "krem"
+  ],
+  "citron": [
+    "caj",
+    "limon",
+    "napoj",
+    "stava",
+    "sirup",
+    "susen",
+    "pivo",
+    "radler",
+    "polotmav",
+    "grep",
+    "limonad",
+    "staroch"
+  ],
+  "kecup": [],
+  "jablk": [
+    "dzus",
+    "stav",
+    "napoj",
+    "chips",
+    "pyre",
+    "kaps",
+    "cider",
+    "ocet"
+  ],
+  "brusink": [
+    "ricola",
+    "bonbon",
+    "pastik",
+    "caj",
+    "dzus",
+    "napoj",
+    "musli",
+    "tycink",
+    "jogurt",
+    "cokol",
+    "susenk",
+    "nektar"
+  ],
+  "protlak": [
+    "spenat",
+    "jablec",
+    "ovocn",
+    "mrkv",
+    "dyn",
+    "brambor"
+  ],
+  "chleb": [
+    "toust",
+    "chlebicek",
+    "chlebicky",
+    "krekr",
+    "vafl",
+    "knackebrot",
+    "strouhank",
+    "toast"
+  ]
+}
